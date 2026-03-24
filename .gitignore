@@ -1,0 +1,79 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# =====================
+# Virtual Environments
+# =====================
+venv/
+env/
+.venv/
+.env/
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# =====================
+# OS Files
+# =====================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# =====================
+# Datasets (large files)
+# =====================
+Datasets/
+*.txt
+!README.md
+
+# =====================
+# Model Checkpoints
+# =====================
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# =====================
+# Training Outputs
+# =====================
+*.png
+*.jpg
+*.jpeg
+
+# =====================
+# LLaMA Weights
+# =====================
+llama-2-7b/
+tokenizer.model
+
+# =====================
+# Misc
+# =====================
+*.log
+*.csv
+*.json
+.ipynb_checkpoints/
+*.ipynb
+temp.py
